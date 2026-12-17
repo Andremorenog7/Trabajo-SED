@@ -1,7 +1,14 @@
 # Trabajo-SED grupo 11
 
+
+| Trabajo | Placa / Entorno | Función principal |
+| :--- | :--- | :--- |
+| **Cerrojo de 4 dígitos** | STM32F407G-DISC1 · C / HAL | Lectura ADC, LCD 16x2, LEDs, PWM/buzzer, turnos, rondas y puntuación |
+| **Controlador de ventilador** | Nexys A7 / 4DDR · VHDL | Modos (FSM), PWM, displays de 7 segmentos, barra de LEDs y etapa de potencia |
+
+---
 ## Microcontroladores:
-### Cerrojo digital en STM32
+### Cerrojo digital en STM32 🔐
 
 Proyecto de microcontroladores desarrollado sobre **STM32**. Consiste en un cerrojo de combinación de **4 dígitos** con feedback visual y sonoro, pantalla **LCD 16x2**, **multijugador por turnos**, **rondas** y **sistema de puntuación**.
 
@@ -23,7 +30,7 @@ El sistema propone adivinar una clave secreta de 4 cifras dentro de un límite d
 - Protoboard y cables de conexión.
 
 ## VHDL:
-### Controlador de ventilador
+### Controlador de ventilador 🪭
 
 Diseño digital descrito en **VHDL** sobre la placa **Nexys A7 / 4DDR**. Consiste en un controlador de ventilador con regulación de velocidad mediante **PWM**, máquina de estados para los modos de operación, visualización en displays de 7 segmentos y barra de LEDs, y una etapa externa de conmutación de potencia.
 
